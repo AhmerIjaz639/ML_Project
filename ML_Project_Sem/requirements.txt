@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+jupyter
+pyyaml
+# After your code works, run `pip freeze > requirements.txt` to pin exact versions.
