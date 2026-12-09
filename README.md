@@ -17,7 +17,7 @@ We do **not** reproduce the whole two-phase system (Phase 2 content analysis and
 - **Journal:** Journal of Cyber Security and Mobility, Vol. 11, Issue 1, pp. 83-104 (2021)
 - **DOI:** https://doi.org/10.13052/jcsm2245-1439.1114
 - **Full text:** https://journals.riverpublishers.com/index.php/JCSANDM/article/download/7203/10193
-- **Quartile evidence:** see `paper/quartile_evidence.png` (to be added after checking SCImago)
+
 
 ## 3. Dataset
 - **UCI Phishing Websites (dataset 327):** https://archive.ics.uci.edu/dataset/327/phishing+websites
@@ -73,21 +73,18 @@ Settings (random seed, split ratio, repeat seeds, model parameters) are stored i
 
 ## 8. Results
 Results will be filled in only after the code has been run. No value is assumed.
-
 | Metric | Paper result | Our result (mean +/- std) | Difference | Notes |
 |---|---|---|---|---|
 | Random Forest accuracy | 96% (Sec. 4.3) / 97% (Sec. 8) | TBD | TBD | Paper gives two different numbers |
 | Logistic Regression accuracy | 92% | TBD | TBD | |
 | SVM accuracy | Figure 3 only | TBD | TBD | Not stated in paper text |
 | Precision / Recall / F1 | Figure 3 only | TBD | TBD | Not stated in paper text |
-
 ## 9. Deviations and limitations
 Document here (and in the report) every difference from the paper, for example:
 - No random seed or hyperparameters given in the paper.
 - Preprocessing is only briefly described in the paper.
 - Handling of duplicate rows and the choice of the positive class.
 - Library versions differ from the original authors.
-
 ## 10. Academic integrity
 - The paper, dataset and any reused code are cited.
 - Any use of AI assistants is disclosed to the instructor.
