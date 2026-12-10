@@ -1,4 +1,3 @@
-python
 pandas
 numpy
 scipy
@@ -7,4 +6,4 @@ matplotlib
 seaborn
 jupyter
 pyyaml
-# After your code works, run `pip freeze > requirements.txt` to pin exact versions.
+# After the code works, run `pip freeze > requirements.txt` to pin exact versions.

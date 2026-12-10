@@ -1,10 +1,33 @@
-seed: 42
-test_size: 0.25
-repeat_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+# All experiment settings live here. No magic numbers inside the code.
+paper_seed: 8888            # seed stated in the paper (Sec. III-C and IV-B)
+test_size: 0.2              # paper: 0.2 test / 0.8 train
+n_selected_features: 9      # paper: nine features chosen by random-forest importance
+repeat_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # extra seeds for mean +/- std
+cv_folds: 5                 # extra stability check
+subsample_size: 5126        # paper says it used 5,126 records
+subsample_seed: 8888
 data_path: "data/Training Dataset.arff"
 target_column: "Result"
-models:
-  logistic_regression:
-    max_iter: 1000
-  random_forest: {}
+id_column: "id"             # dropped if present (case-insensitive match)
+paper_features:             # the nine features named in the paper (Sec. III-E)
+  - URL_of_Anchor
+  - SSLfinal_State
+  - Prefix_Suffix
+  - web_traffic
+  - having_Sub_Domain
+  - age_of_domain
+  - Request_URL
+  - Page_Rank
+  - Links_in_tags
+runs:                       # three documented data variants
+  A_full_data: {drop_duplicates: false, subsample: false}
+  B_no_duplicates: {drop_duplicates: true, subsample: false}
+  C_paper_size_subsample: {drop_duplicates: true, subsample: true}
+models:                     # paper gives NO hyperparameters -> sklearn defaults
+  gaussian_nb: {}
   svm: {}
+  knn: {}
+  logistic_regression: {max_iter: 1000}
+  mlp: {max_iter: 1000}
+  gradient_boosting: {}
+  random_forest: {}

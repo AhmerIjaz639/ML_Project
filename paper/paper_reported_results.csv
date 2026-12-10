@@ -1,0 +1,36 @@
+item,metric,value,source,note
+ensemble_7_models,accuracy,0.954,Table IV,Text of Sec. III-C says "up to 95.5%"
+ensemble_7_models,precision,0.935,Table IV,
+ensemble_7_models,recall,0.959,Table IV,
+ensemble_7_models,f1,0.947,Table IV,
+ensemble_7_models,confusion_printed_col1,560,Table III,Printed under header True Positive
+ensemble_7_models,confusion_printed_col2,18,Table III,Printed under header False Negative
+ensemble_7_models,confusion_printed_col3,29,Table III,Printed under header False Positive
+ensemble_7_models,confusion_printed_col4,419,Table III,Printed under header True Negative
+azure_boosted_decision_tree,accuracy,0.973,Table II,Azure ML Studio model; sklearn analog = GradientBoostingClassifier (approximate)
+azure_boosted_decision_tree,precision,0.985,Table II,
+azure_boosted_decision_tree,recall,0.956,Table II,
+azure_boosted_decision_tree,f1,0.970,Table II,
+azure_decision_forest,accuracy,0.969,Table II,sklearn analog = RandomForestClassifier (approximate)
+azure_decision_forest,precision,0.982,Table II,
+azure_decision_forest,recall,0.949,Table II,
+azure_decision_forest,f1,0.966,Table II,
+azure_logistic_regression,accuracy,0.930,Table II,sklearn analog = LogisticRegression
+azure_logistic_regression,precision,0.924,Table II,
+azure_logistic_regression,recall,0.924,Table II,
+azure_logistic_regression,f1,0.924,Table II,
+azure_neural_network,accuracy,0.962,Table II,sklearn analog = MLPClassifier (approximate)
+azure_neural_network,precision,0.964,Table II,
+azure_neural_network,recall,0.953,Table II,
+azure_neural_network,f1,0.959,Table II,
+azure_svm,accuracy,0.920,Table II,Azure two-class SVM; sklearn analog = SVC (try linear and rbf)
+azure_svm,precision,0.913,Table II,
+azure_svm,recall,0.913,Table II,
+azure_svm,f1,0.913,Table II,
+azure_averaged_perceptron,accuracy,0.926,Table II,sklearn analog = Perceptron (approximate)
+azure_averaged_perceptron,precision,0.916,Table II,
+azure_averaged_perceptron,recall,0.924,Table II,
+azure_averaged_perceptron,f1,0.920,Table II,
+azure_bayes_point_machine,accuracy,0.925,Table II,No sklearn equivalent - not reproduced
+azure_decision_jungle,accuracy,0.952,Table II,No sklearn equivalent - not reproduced
+azure_locally_deep_svm,accuracy,0.966,Table II,No sklearn equivalent - not reproduced

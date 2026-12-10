@@ -1,4 +1,2 @@
-# Notebooks
-
-Main notebook: `phishing_reproduction.ipynb`
-Order of cells: load data -> check data -> split 75:25 -> train 3 models -> evaluate -> repeat with seeds -> save outputs.
+# Notebook
+`phishing_reproduction.ipynb` imports from `src/` and runs the steps in order with an explanation before each cell.
