@@ -15,7 +15,7 @@ Our result is an **approximate reproduction**: the paper reports 5,126 records b
 - **Journal:** International Journal of Advanced Computer Science and Applications (IJACSA), Vol. 10, No. 1, 2019, pp. 252-257
 - **DOI:** https://doi.org/10.14569/IJACSA.2019.0100133
 - **Full text (open access):** https://thesai.org/Downloads/Volume10No1/Paper_33_Phishing_Website_Detection.pdf
-- **Quartile evidence:** `paper/quartile_evidence.png` 
+- **Quartile evidence:** `paper/quartile_evidence.png` , URL --> https://www.scimagojr.com/journalsearch.php?q=21100867241&tip=sid&clean=0#google_vignette
 
 ## 3. Dataset
 - **UCI Phishing Websites (dataset 327):** https://archive.ics.uci.edu/dataset/327/phishing+websites
