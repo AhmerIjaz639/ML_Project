@@ -45,7 +45,7 @@ pip install -r requirements.txt
 
 ## 6. How to run
 1. Put `Training Dataset.arff` in `data/` (see `data/README.md`).
-2. Run everything: `python -m src.run_all`  (or open the notebook and Run All).
+2. Run everything from the repository root: `python -m src.run_all`.
 3. Results appear in `outputs/` (logs, figures, CSV files).
 
 ## 7. Method summary
@@ -53,12 +53,12 @@ pip install -r requirements.txt
 |---|---|
 | Data | UCI Phishing Websites, 30 features, target `Result` (phishing = positive class) |
 | Runs | A: full data (11,055) / B: duplicates removed (5,849) / C: 5,126-row subsample (paper size) |
-| Feature selection | Random-forest importance, keep 9 features (compare with the paper's 9) |
+| Feature selection | The paper's exact nine named features; random-forest-regressor importances are also recorded |
 | Split | 80% train / 20% test, seed 8888 (paper) |
 | Models | Gaussian NB, SVM, KNN, Logistic Regression, MLP, Gradient Boosting, Random Forest |
 | Ensemble | Majority vote of the 7 models |
 | Metrics | Accuracy, precision, recall, F1, confusion matrix |
-| Repeats | Seeds 0-9: mean +/- standard deviation; 5-fold CV as extra check |
+| Repeats | Seeds 0-9: mean +/- standard deviation; 5-fold stratified CV as an extra check |
 
 ## 8. Results
 Filled only from generated files. No value is assumed.
@@ -70,8 +70,13 @@ Filled only from generated files. No value is assumed.
 | Ensemble recall | 0.959 | TBD | TBD | TBD | |
 | Ensemble F1 | 0.947 | TBD | TBD | TBD | |
 
-## 9. Deviations and limitations
-See `docs/deviations.md` (record count, hyperparameters, Azure models, possible leakage in feature selection, class-label orientation).
+## 9. Outputs and limitations
+Generated CSV files and figures are written under `outputs/`. Exact numeric
+agreement cannot be guaranteed: the paper does not identify how its 5,126 rows
+were selected or publish model hyperparameters, and its Azure ML models differ
+from scikit-learn implementations. The reproduction uses the documented
+5,126-row deterministic sample and records the differences from the reported
+metrics in `outputs/results/paper_comparison.csv`. See `docs/deviations.md`.
 
 ## 10. Academic integrity
 Paper, dataset and libraries are cited. AI-assistant use is disclosed in `docs/AI_DISCLOSURE.md`. No metric is invented or copied without running the code.

@@ -1,0 +1,4 @@
+run,rows,features,legitimate,phishing,duplicate_rows_removed,subsampled_rows_removed
+A_full_data,11055,30,6157,4898,0,0
+B_no_duplicates,5849,30,2830,3019,5206,0
+C_paper_size_subsample,5126,30,2479,2647,5206,723
