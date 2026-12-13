@@ -1,8 +1,15 @@
-# ML_Project_Group
+# Machine Learning Project - Group 08
+
 ## Reproduction of "Phishing Website Detection: An Improved Accuracy through Feature Selection and Ensemble Learning"
 
-**Course:** Machine Learning | **Semester:** 5 | 
----
+**Course:** Machine Learning | **Semester:** 5 | **Group:** 08
+
+### Group members
+
+| Name | Student ID |
+|---|---|
+| Ahmer Ijaz | FA24-BCS-010 |
+| Mahum Riaz | FA24-BCS-049 |
 
 ## 1. What this project does
 We reproduce the experiments of the paper below: feature selection (random forest, 9 features) followed by a 7-model majority-vote ensemble on the UCI Phishing Websites dataset, using the paper's seed (8888) and 80:20 split. We also reproduce the paper's "Experiment A" idea (individual models on all 30 features) using scikit-learn analogs.
