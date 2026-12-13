@@ -6,4 +6,13 @@
 - `run_all.py` runs the seed-8888 experiments, all-feature baselines, repeated
   splits, five-fold validation, paper comparison, and figures.
 
-Run from the repository root with `python -m src.run_all`.
+Run from the repository root in an environment with the packages in
+`requirements.txt` installed:
+
+```bash
+python -m src.run_all
+```
+
+For Conda, activate the intended environment before running the command. In
+VS Code, select that same environment as the Python interpreter and (when using
+`notebooks/file.ipynb`) as the notebook kernel.

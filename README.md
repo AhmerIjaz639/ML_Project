@@ -15,38 +15,60 @@ Our result is an **approximate reproduction**: the paper reports 5,126 records b
 - **Journal:** International Journal of Advanced Computer Science and Applications (IJACSA), Vol. 10, No. 1, 2019, pp. 252-257
 - **DOI:** https://doi.org/10.14569/IJACSA.2019.0100133
 - **Full text (open access):** https://thesai.org/Downloads/Volume10No1/Paper_33_Phishing_Website_Detection.pdf
-- **Quartile evidence:** `paper/quartile_evidence.png` , URL --> https://www.scimagojr.com/journalsearch.php?q=21100867241&tip=sid&clean=0#google_vignette
+- **Quartile evidence:** `paper/quartile_evidence.png.png` (see the SCImago listing: https://www.scimagojr.com/journalsearch.php?q=21100867241&tip=sid&clean=0#google_vignette)
 
 ## 3. Dataset
 - **UCI Phishing Websites (dataset 327):** https://archive.ics.uci.edu/dataset/327/phishing+websites
 - DOI: https://doi.org/10.24432/C51W2X
-- Download steps: `data/README.md`. The data file is not re-distributed.
+- Dataset file: `data/Training Dataset.arff` (included in this repository); see `data/README.md`.
 
 ## 4. Folder structure
 ```
 ML_Project_GroupXX/
 ├── README.md  requirements.txt  config.yaml
 ├── data/        dataset + download instructions
-├── notebooks/   main runnable notebook
-├── src/         project code (modules)
+├── notebooks/   file.ipynb
+├── src/         pipeline.py, run_all.py
 ├── outputs/     logs, figures, result files
 ├── paper/       paper PDF, quartile evidence, reported results, feasibility text
 ├── report/      technical report
-└── docs/        paper facts, deviations, code explanation, viva notes, AI disclosure
+└── docs/        paper facts, deviations, AI disclosure
 ```
 
 ## 5. Setup
+
+### Anaconda
+In Anaconda Prompt, activate the environment you want to use, then install the project dependencies into that environment:
+
 ```bash
-python -m venv venv
-# Windows:        venv\Scripts\activate
-# macOS / Linux:  source venv/bin/activate
-pip install -r requirements.txt
+conda activate YOUR_ENV_NAME
+python -m pip install -r requirements.txt
 ```
 
+Replace `YOUR_ENV_NAME` with your Conda environment name (for example, `base`).
+If the packages are already installed in that environment, you can skip the
+install command.
+
+### VS Code
+Open this repository as a folder, then use **Python: Select Interpreter** to
+choose the same Conda environment. For `notebooks/file.ipynb`, also select that
+environment as the notebook kernel. Open a new VS Code terminal after selecting
+the interpreter so the terminal uses the selected environment.
+
 ## 6. How to run
-1. Put `Training Dataset.arff` in `data/` (see `data/README.md`).
-2. Run everything from the repository root: `python -m src.run_all`.
-3. Results appear in `outputs/` (logs, figures, CSV files).
+From Anaconda Prompt, change to the repository root and run the pipeline:
+
+```bat
+cd /d "C:\path\to\ML_Project"
+python -m src.run_all
+```
+
+In VS Code, run the same command in its terminal. Alternatively, open
+`notebooks/file.ipynb`, select the Conda kernel, and run its cell; it launches
+the pipeline with the selected kernel's Python interpreter.
+
+Results appear in `outputs/results/`, figures in `outputs/figures/`, and logs
+in `outputs/logs/`.
 
 ## 7. Method summary
 | Step | Detail |
@@ -65,10 +87,10 @@ Filled only from generated files. No value is assumed.
 
 | Metric | Paper result | Our result (Run C, seed 8888) | Our result (mean +/- std) | Difference | Notes |
 |---|---|---|---|---|---|
-| Ensemble accuracy | 0.954 | TBD | TBD | TBD | |
-| Ensemble precision | 0.935 | TBD | TBD | TBD | |
-| Ensemble recall | 0.959 | TBD | TBD | TBD | |
-| Ensemble F1 | 0.947 | TBD | TBD | TBD | |
+| Ensemble accuracy | 0.954 | 0.915 | 0.931 +/- 0.006 | -0.039 | |
+| Ensemble precision | 0.935 | 0.914 | 0.935 +/- 0.009 | -0.021 | |
+| Ensemble recall | 0.959 | 0.915 | 0.933 +/- 0.009 | -0.044 | |
+| Ensemble F1 | 0.947 | 0.914 | 0.934 +/- 0.005 | -0.033 | |
 
 ## 9. Outputs and limitations
 Generated CSV files and figures are written under `outputs/`. Exact numeric
