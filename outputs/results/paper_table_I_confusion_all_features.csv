@@ -1,0 +1,8 @@
+Classification,True Positive,False Negative,False Positive,True Negative
+Gaussian Naive Bayes,980,1,884,346
+SVM,917,64,39,1191
+KNN,916,65,59,1171
+Logistic Regression,895,86,72,1158
+MLP Neural Network,949,32,43,1187
+Gradient Boosting,912,69,45,1185
+Random Forest,943,38,21,1209

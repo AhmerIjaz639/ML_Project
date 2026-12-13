@@ -1,0 +1,8 @@
+Classification,Accuracy,Precision,Recall,F1 Score
+Gaussian Naive Bayes,0.624,0.568,1.0,0.725
+SVM,0.904,0.922,0.88,0.9
+KNN,0.904,0.902,0.904,0.903
+Logistic Regression,0.897,0.907,0.882,0.894
+MLP Neural Network,0.914,0.912,0.915,0.914
+Gradient Boosting,0.913,0.913,0.911,0.912
+Random Forest,0.925,0.925,0.923,0.924
