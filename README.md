@@ -24,7 +24,7 @@ Our result is an **approximate reproduction**: the paper reports 5,126 records b
 
 ## 4. Folder structure
 ```
-ML_Project_GroupXX/
+ML_Project_Group08/
 ├── README.md  requirements.txt  config.yaml
 ├── data/        dataset + download instructions
 ├── notebooks/   file.ipynb
