@@ -11,3 +11,7 @@
 2026-12-12 16:30:17,049 INFO C_paper_size_subsample: majority-vote accuracy=0.9152
 2026-12-12 16:32:49,741 INFO Completed reproduction pipeline; outputs written to C:\Users\ARHAM IJAZ\ML_Project\outputs
 2026-12-12 16:36:32,388 INFO Completed reproduction pipeline; outputs written to C:\Users\ARHAM IJAZ\ML_Project\outputs
+2026-12-13 22:12:45,473 INFO A_full_data: majority-vote accuracy=0.9389
+2026-12-13 22:14:28,147 INFO B_no_duplicates: majority-vote accuracy=0.9248
+2026-12-13 22:14:55,827 INFO C_paper_size_subsample: majority-vote accuracy=0.9152
+2026-12-13 22:18:09,403 INFO Completed reproduction pipeline; outputs written to C:\Users\ARHAM IJAZ\ML_Project\outputs
