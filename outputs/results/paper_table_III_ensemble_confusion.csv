@@ -1,2 +1,2 @@
 Classification,True Positive,False Negative,False Positive,True Negative
-Ensemble (majority vote),498,26,45,457
+Ensemble (majority vote),465,43,44,474
