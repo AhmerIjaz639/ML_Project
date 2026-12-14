@@ -1,2 +1,2 @@
 Classification,Accuracy,Precision,Recall,F1 Score
-Ensemble (majority vote),0.915,0.914,0.915,0.914
+Ensemble (majority vote),0.931,0.917,0.95,0.933

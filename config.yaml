@@ -1,5 +1,5 @@
 # All experiment settings live here. No magic numbers inside the code.
-paper_seed: 8888            # seed stated in the paper (Sec. III-C and IV-B)
+paper_seed: 8888        # seed stated in the paper (Sec. III-C and IV-B)
 test_size: 0.2              # paper: 0.2 test / 0.8 train
 n_selected_features: 9      # paper: nine features chosen by random-forest importance
 repeat_seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # extra seeds for mean +/- std
