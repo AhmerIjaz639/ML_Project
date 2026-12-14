@@ -36,22 +36,52 @@ class PaperReproductionTests(unittest.TestCase):
         self.assertEqual(selected, self.config["paper_features"])
         self.assertEqual(len(selected), 9)
 
-    def test_table_iii_confusion_matrix_reproduces_table_iv_metrics(self):
-        # Table III is printed as TP/FN/FP/TN = 560/18/29/419.
-        y_true = [1] * 437 + [0] * 589
-        y_pred = [1] * 419 + [0] * 18 + [1] * 29 + [0] * 560
-        result = calculate_metrics(
+    def test_paper_table_iii_metrics_under_both_positive_class_choices(self):
+        # Literal Table III is TP/FN/FP/TN = 560/18/29/419.
+        y_true = [1] * 578 + [0] * 448
+        y_pred = [1] * 560 + [0] * 18 + [1] * 29 + [0] * 419
+        phishing_positive = calculate_metrics(
             y_true,
             y_pred,
             run="paper_table_iii",
-            model="reported_confusion_matrix",
+            model="printed_phishing_positive",
             seed=8888,
         )
-        self.assertEqual((result["tn"], result["fp"], result["fn"], result["tp"]), (560, 29, 18, 419))
-        self.assertAlmostEqual(result["accuracy"], 0.954, places=3)
-        self.assertAlmostEqual(result["precision"], 0.935, places=3)
-        self.assertAlmostEqual(result["recall"], 0.959, places=3)
-        self.assertAlmostEqual(result["f1"], 0.947, places=3)
+        legitimate_positive = calculate_metrics(
+            [1 - value for value in y_true],
+            [1 - value for value in y_pred],
+            run="paper_table_iii",
+            model="relabelled_legitimate_positive",
+            seed=8888,
+        )
+
+        self.assertEqual(
+            (
+                phishing_positive["tn"],
+                phishing_positive["fp"],
+                phishing_positive["fn"],
+                phishing_positive["tp"],
+            ),
+            (419, 29, 18, 560),
+        )
+        self.assertAlmostEqual(phishing_positive["accuracy"], 0.954, places=3)
+        self.assertAlmostEqual(phishing_positive["precision"], 0.951, places=3)
+        self.assertAlmostEqual(phishing_positive["recall"], 0.969, places=3)
+        self.assertAlmostEqual(phishing_positive["f1"], 0.960, places=3)
+
+        self.assertEqual(
+            (
+                legitimate_positive["tn"],
+                legitimate_positive["fp"],
+                legitimate_positive["fn"],
+                legitimate_positive["tp"],
+            ),
+            (560, 18, 29, 419),
+        )
+        self.assertAlmostEqual(legitimate_positive["accuracy"], 0.954, places=3)
+        self.assertAlmostEqual(legitimate_positive["precision"], 0.959, places=3)
+        self.assertAlmostEqual(legitimate_positive["recall"], 0.935, places=3)
+        self.assertAlmostEqual(legitimate_positive["f1"], 0.947, places=3)
 
 
 if __name__ == "__main__":

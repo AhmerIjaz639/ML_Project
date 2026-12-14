@@ -22,7 +22,7 @@ Our result is an **approximate reproduction**: the paper reports 5,126 records b
 - **Journal:** International Journal of Advanced Computer Science and Applications (IJACSA), Vol. 10, No. 1, 2019, pp. 252-257
 - **DOI:** https://doi.org/10.14569/IJACSA.2019.0100133
 - **Full text (open access):** https://thesai.org/Downloads/Volume10No1/Paper_33_Phishing_Website_Detection.pdf
-- **Quartile evidence:** `paper/quartile_evidence.png.png` (see the SCImago listing: https://www.scimagojr.com/journalsearch.php?q=21100867241&tip=sid&clean=0#google_vignette)
+- **Quartile evidence:** `paper/quartile_evidence.png` (see the SCImago listing: https://www.scimagojr.com/journalsearch.php?q=21100867241&tip=sid&clean=0#google_vignette)
 
 ## 3. Dataset
 - **UCI Phishing Websites (dataset 327):** https://archive.ics.uci.edu/dataset/327/phishing+websites
@@ -94,10 +94,12 @@ Filled only from generated files. No value is assumed.
 
 | Metric | Paper result | Our result (Run C, seed 8888) | Our result (mean +/- std) | Difference | Notes |
 |---|---|---|---|---|---|
-| Ensemble accuracy | 0.954 | 0.915 | 0.931 +/- 0.006 | -0.039 | |
-| Ensemble precision | 0.935 | 0.914 | 0.935 +/- 0.009 | -0.021 | |
-| Ensemble recall | 0.959 | 0.915 | 0.933 +/- 0.009 | -0.044 | |
-| Ensemble F1 | 0.947 | 0.914 | 0.934 +/- 0.005 | -0.033 | |
+| Ensemble accuracy | 0.954 | 0.915 | 0.931 +/- 0.006 | -0.039 | Comparable metric |
+| Ensemble precision | 0.935 | 0.914 | 0.935 +/- 0.009 | -0.021 | Arithmetic difference only; paper positive-class convention is ambiguous |
+| Ensemble recall | 0.959 | 0.915 | 0.933 +/- 0.009 | -0.044 | Arithmetic difference only; paper positive-class convention is ambiguous |
+| Ensemble F1 | 0.947 | 0.914 | 0.934 +/- 0.005 | -0.033 | F1 is unchanged by consistently reversing binary positive class |
+
+**Metric note:** The paper's Table III confusion counts and Table IV precision/recall are internally inconsistent under a proper class-label interpretation. See `docs/paper_facts.md` and the final report; accuracy is comparable, but interpret the paper's precision/recall comparison cautiously.
 
 ## 9. Outputs and limitations
 Generated CSV files and figures are written under `outputs/`. Exact numeric
